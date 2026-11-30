@@ -6,3 +6,5 @@
 - `updates/stable.json`：ECDSA P-256 签名的程序更新清单
 
 PC 端请前往主仓库：[kahvia-d/IMAO](https://github.com/kahvia-d/IMAO)。
+
+欢迎加入IMAO交流群：1109700733
